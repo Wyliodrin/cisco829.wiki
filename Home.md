@@ -54,4 +54,4 @@ Requirements:
 *USB male-male cable (one end **A** - classic, the other **mini B**)
 
 1. Connect the USB cable from the console port of the router to the computer
-![Usb Cable](http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50| width=100)
+<img src="http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50" width="200" height="200">
