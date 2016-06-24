@@ -37,3 +37,11 @@ User EXEC | Enter into terminal | `Router> ` | Use **logout** command | Normal u
 Privileged EXEC | From user EXEC mode, use the **enable** command | `Router# ` | Use **disable** command | Root user
 Global configuration  | From privileged EXEC mode, use the **configure terminal** command | `Router(config)#  ` | Use **end** command | Root user who makes system changes
 Localized configuration | From global configuration mode, use specific commands | `Router(config-if)# `<br> `Router(config-subif)# ` | Use **exit** command to return to global configuration<br>Use **end** command to return to privileged EXEC mode | Root user who makes specific system changes
+
+There are 2 keys that help us find a command faster:
+*? (Question Mark)
+*TAB
+
+Pressing **?** shows current commands that can be executed by completing the current line and at the same time, the arguments we can pass to run that command.
+
+Pressing **TAB** completes the current line with the only command/argument accepted (it works just like the **TAB** in Linux).
