@@ -92,10 +92,12 @@ Command | Purpose
 `IR800(config)# ` **interface giga1** | Enter configuration mode for GigabitEthernet 1
 `IR800(config-if)# ` **switchport mode access** | Force port in access mode (one VLAN through it)
 `IR800(config-if)# ` **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` **no shutdown** | Make sure the interface is up
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config)# ` **interface giga4** | Enter configuration mode for GigabitEthernet 4
 `IR800(config-if)# ` **switchport mode access** | Force port in access mode (one VLAN through it)
 `IR800(config-if)# ` **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` **no shutdown** | Make sure the interface is up
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config)# ` **line vty 0 4** | Enter configuration mode for virtual lines 0 to 4
 `IR800(config-line)# ` **transport input telnet** | Put Telnet as the protocol for connecting to these lines
@@ -107,7 +109,7 @@ Command | Purpose
 
 Note: The address may not be immediately assigned, it usually takes around 30 seconds to one minute for the whole process to stabilize. 
 
-######2. On the computer enter in a terminal and write
+######4. On the computer enter in a terminal and write
 ```sh
 telnet x.x.x.x              #where x.x.x.x is the IP on seen on the output of the last command
 Password: wyliodrin         #telnet password, will not be visible when written
@@ -117,4 +119,46 @@ Password: wyliodrinPriv     #privileged EXEC password, again not visible
 IR800#
 ```
 
-######3. We now successfully connected through Telnet to our router.
+######5. We now successfully connected through Telnet to our router.
+
+## Connect to Yocto Linux's terminal
+
+Requirements:
+* Console connection to the Cisco Router
+
+The Cisco Router has a special invisible port GigabitEthernet5 which is used solely for connection with Yocto Linux's ethernet interface.
+
+######1. Give the following commands on the IOS terminal:
+Command | Purpose
+:---:|:---:
+`IR800> ` **enable** | Get to privileged EXEC mode
+`IR800# ` **configure terminal** | Get to global configuration mode
+`IR800(config)# ` **interface giga5** | Enter configuration mode for GigabitEthernet 5
+`IR800(config-if)# ` **ip address 10.0.0.1 255.255.255.0** | Put IP address on this interface
+`IR800(config-if)# ` **ipv6 enable** | Open IPv6 communication on this interface
+`IR800(config-if)# ` **ipv6 address auto** | Autoconfiguration of IPv6 address
+`IR800(config-if)# ` **no shutdown** | Make sure the interface is up
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **ip dhcp pool LINUXPOOL** | Enter configuration mode for DHCP pool with name LINUXPOOL
+`IR800(dhcp-config)# ` **network 10.0.0.0 255.255.255.0** | Network range for DHCP
+`IR800(dhcp-config)# ` **default-router 10.0.0.1** | Address of the interface that routes the trafic
+`IR800(dhcp-config)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **line 1/4** | Enter configuration mode for Linux's line
+`IR800(config-line)# ` **transport input all** | Permit connection through any method possible
+`IR800(config-line)# ` **end** | Return to privileged EXEC mode
+`IR800# ` **show iox host list detail** | Info about Linux's state
+
+Note: It may take a while for Linux to initialize, so if the last command does not give the expected output, repeat it several times.
+
+######2. We will connect to the Linux using a feature of the Cisco Router: Telneting to the interface GigabitEthernet 5 address on the port **2070** will open a terminal on Yocto Linux.
+```
+IR800(config)# telnet 10.0.0.1 2070
+```
+
+######3. Input `root` as the username (there is no password set up).
+
+######4. We successfully reached a Linux terminal prompt.
+```sh
+root@IR800-GOS-1:~# 
+```
+
