@@ -55,6 +55,14 @@ Requirements:
 
 <img src="http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50" width="200" height="200">
 
-####1. Connect the USB cable from the console port of the router to the computer
-####2. Open a Linux terminal window on the computer.
-####3. To connect through console line to the Cisco Router we use the 
+######1. Connect the USB cable from the console port of the router to the computer
+
+######2. Open a Linux terminal window on the computer.
+
+######3. To connect through console line to the Cisco Router we use the command
+```bash
+sudo screen /dev/ttyUSB1 9600
+```
+(The router boots slowly, so it will take a while from plugging it in to actually giving it commands.)
+
+######4.We will reach a prompt `IR800> ` which means that we successfully connected to the IOS console in user EXEC mode.
