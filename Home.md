@@ -97,3 +97,8 @@ Command | Purpose
 `IR800(config-if)# ` **switchport mode access** | Force port in access mode (one VLAN through it)
 `IR800(config-if)# ` **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **line vty 0 4** | Enter configuration mode for virtual lines 0 to 4
+`IR800(config-line)# ` **transport input telnet** | Put Telnet as the protocol for connecting to these lines
+`IR800(config-line)# ` **password _wyliodrin_** | Telnet password
+`IR800(config-line)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **enable secret _wyliodrinPriv_** | Password for privileged EXEC mode
