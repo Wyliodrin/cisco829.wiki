@@ -45,3 +45,13 @@ There are 2 keys that help us find a command faster:
 Pressing **?** shows current commands that can be executed by completing the current line and at the same time, the arguments we can pass to run that command.
 
 Pressing **TAB** completes the current line with the only command/argument accepted (it works just like the **TAB** in Linux).
+
+## Connecting to the Cisco IR829GW Router
+
+Requirements:
+*Computer running Linux
+*Cisco IR829GW Router
+*USB male-male cable (one end **A** - classic, the other **mini B**)
+
+1. Connect the USB cable from the console port of the router to the computer
+![Usb Cable](http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50| width=100)
