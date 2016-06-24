@@ -109,11 +109,11 @@ Note: The address may not be immediately assigned, it usually takes around 30 se
 
 ######2. On the computer enter in a terminal and write
 ```sh
-**telnet x.x.x.x**              #where x.x.x.x is the IP on seen on the output of the last command
-Password: **wyliodrin**         #telnet password, will not be visible when written
+telnet x.x.x.x              #where x.x.x.x is the IP on seen on the output of the last command
+Password: wyliodrin         #telnet password, will not be visible when written
 
-IR800> **enable**
-Password: **wyliodrinPriv**     #privileged EXEC password
+IR800> enable
+Password: wyliodrinPriv     #privileged EXEC password, again not visible
 IR800#
 ```
 
