@@ -79,13 +79,12 @@ Requirements:
 ######2. Connect the other ethernet cable between the DHCP capable device and the Cisco router (interface GE1).
 
 ######3. Give the following commands on the IOS terminal:
-
-Prompt | Command | Purpose
+Command | Purpose
 :---:|:---:
 `IR800> ` **enable** | Get to privileged EXEC mode
 `IR800# ` **configure terminal** | Get to global configuration mode
-`IR800(config)# `**interface vlan 100** | Enter configuration mode for VLAN 100
-`IR800(config-if)# `**ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
+`IR800(config)# ` **interface vlan 100** | Enter configuration mode for VLAN 100
+`IR800(config-if)# ` **ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
 `IR800(config-if)# ` **no shutdown** | Make sure the VLAN interface is up
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config)# ` **vlan 100** | Make sure the VLAN is created
