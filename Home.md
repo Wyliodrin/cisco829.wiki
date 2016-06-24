@@ -55,7 +55,7 @@ Requirements:
 
 <img src="http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50" width="200" height="200">
 
-######1. Connect the USB cable from the console port of the router to the computer
+######1. Connect the USB cable from the console port of the router to the computer.
 
 ######2. Open a Linux terminal window on the computer.
 
@@ -66,3 +66,35 @@ sudo screen /dev/ttyUSB1 9600
 (The router boots slowly, so it will take a while from plugging it in to actually giving it commands.)
 
 ######4.We will reach a prompt `IR800> ` which means that we successfully connected to the IOS console in user EXEC mode.
+
+## Starting Telnet on Cisco IR829GW Router
+
+Requirements:
+* Connection to IOS terminal through console cable
+* 2 Ethernet RJ-45 cable
+* DHCP server or home router with DHCP capabilities
+
+######1. Connect one ethernet cable between the computer and the Cisco router (interface GE4).
+
+######2. Connect the other ethernet cable between the DHCP capable device and the Cisco router (interface GE1).
+
+######3. Give the following commands on the IOS terminal:
+
+Prompt | Command | Purpose
+:---:|:---:|:---:
+`IR800> ` | **enable** | Get to privileged EXEC mode
+`IR800# ` | **configure terminal** | Get to global configuration mode
+`IR800(config)# ` | **interface vlan 100** | Enter configuration mode for VLAN 100
+`IR800(config-if)# ` | **ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
+`IR800(config-if)# ` | **no shutdown** | Make sure the VLAN interface is up
+`IR800(config-if)# ` | **exit** | Exit to global configuration mode
+`IR800(config)# ` | **vlan 100** | Make sure the VLAN is created
+`IR800(config-vlan)# ` | **exit** | Exit to global configuration mode
+`IR800(config)# ` | **interface giga1** | Enter configuration mode for GigabitEthernet 1
+`IR800(config-if)# ` | **switchport mode access** | Force port in access mode (one VLAN through it)
+`IR800(config-if)# ` | **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` | **exit** | Exit to global configuration mode
+`IR800(config)# ` | **interface giga4** | Enter configuration mode for GigabitEthernet 4
+`IR800(config-if)# ` | **switchport mode access** | Force port in access mode (one VLAN through it)
+`IR800(config-if)# ` | **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` | **exit** | Exit to global configuration mode
