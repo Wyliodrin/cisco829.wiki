@@ -1,5 +1,5 @@
 ![Router IR829GW](http://www.cisco.com/c/dam/en/us/products/collateral/routers/829-industrial-router/datasheet-c78-734981.docx/_jcr_content/renditions/datasheet-c78-734981_0.jpg)
-### Guide to deploy Wyliodrin to Cisco IR829GW
+# Guide to deploy Wyliodrin to Cisco IR829GW
 
 ## Cisco Router Basics
 
@@ -50,8 +50,11 @@ Pressing **TAB** completes the current line with the only command/argument accep
 
 Requirements:
 * Computer running Linux
-* Cisco IR829GW Router
 * USB male-male cable (one end **A** - classic, the other **mini B**)
+* Cisco IR829GW Router
 
-1. Connect the USB cable from the console port of the router to the computer
 <img src="http://c.shld.net/rpx/i/s/i/spin/image/spin_prod_898267412??hei=64&wid=64&qlt=50" width="200" height="200">
+
+####1. Connect the USB cable from the console port of the router to the computer
+####2. Open a Linux terminal window on the computer.
+####3. To connect through console line to the Cisco Router we use the 
