@@ -3,4 +3,10 @@
 
 ## Cisco Router Basics
 
-Every Cisco Router has an internal console/terminal akin to Linux. In order to access it we have to connect to the router through one of its many ports:* Serial * Fast Ethernet * Gigabit Ethernet * 3G * 4G * Console
+Every Cisco Router has an internal console/terminal akin to Linux. In order to access it we have to connect to the router through one of its many ports: 
+* Serial 
+* Fast Ethernet 
+* Gigabit Ethernet 
+* 3G 
+* 4G 
+* Console
