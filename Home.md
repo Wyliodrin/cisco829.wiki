@@ -81,20 +81,20 @@ Requirements:
 ######3. Give the following commands on the IOS terminal:
 
 Prompt | Command | Purpose
-:---:|:---:|:---:
-`IR800> ` | **enable** | Get to privileged EXEC mode
-`IR800# ` | **configure terminal** | Get to global configuration mode
-`IR800(config)# ` | **interface vlan 100** | Enter configuration mode for VLAN 100
-`IR800(config-if)# ` | **ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
-`IR800(config-if)# ` | **no shutdown** | Make sure the VLAN interface is up
-`IR800(config-if)# ` | **exit** | Exit to global configuration mode
-`IR800(config)# ` | **vlan 100** | Make sure the VLAN is created
-`IR800(config-vlan)# ` | **exit** | Exit to global configuration mode
-`IR800(config)# ` | **interface giga1** | Enter configuration mode for GigabitEthernet 1
-`IR800(config-if)# ` | **switchport mode access** | Force port in access mode (one VLAN through it)
-`IR800(config-if)# ` | **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
-`IR800(config-if)# ` | **exit** | Exit to global configuration mode
-`IR800(config)# ` | **interface giga4** | Enter configuration mode for GigabitEthernet 4
-`IR800(config-if)# ` | **switchport mode access** | Force port in access mode (one VLAN through it)
-`IR800(config-if)# ` | **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
-`IR800(config-if)# ` | **exit** | Exit to global configuration mode
+:---:|:---:
+`IR800> ` **enable** | Get to privileged EXEC mode
+`IR800# ` **configure terminal** | Get to global configuration mode
+`IR800(config)# `**interface vlan 100** | Enter configuration mode for VLAN 100
+`IR800(config-if)# `**ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
+`IR800(config-if)# ` **no shutdown** | Make sure the VLAN interface is up
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **vlan 100** | Make sure the VLAN is created
+`IR800(config-vlan)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **interface giga1** | Enter configuration mode for GigabitEthernet 1
+`IR800(config-if)# ` **switchport mode access** | Force port in access mode (one VLAN through it)
+`IR800(config-if)# ` **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **interface giga4** | Enter configuration mode for GigabitEthernet 4
+`IR800(config-if)# ` **switchport mode access** | Force port in access mode (one VLAN through it)
+`IR800(config-if)# ` **switchport access vlan 100** | When in access mode, the port will belong to VLAN 100
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
