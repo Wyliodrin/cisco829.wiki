@@ -32,8 +32,8 @@ The console port jack varies from router to router. It can be any of:
 Cisco terminal runs in one of four **modes** which are presented in the following table:
 
 Terminal Mode | Access Method | Prompt | Exit Method | Linux Console Similarity
-:---:|:---:|:---:|:---:
+:---:|:---:|:---:|:---:|:---:
 User EXEC | Enter into terminal | `Router> ` | Use **logout** command | Normal user
 Privileged EXEC | From user EXEC mode, use the **enable** command | `Router# ` | Use **disable** command | Root user
 Global configuration  | From privileged EXEC mode, use the **configure terminal** command | `Router(config)#  ` | Use **end** command | Root user who makes system changes
-Localized configuration | From global configuration mode, use specific commands | `Router(config-if)# `<br> `Router(config-subif)# ` | Use **exit** command to return to global configuration<br>Use **end** command to return to privileged EXEC mode
+Localized configuration | From global configuration mode, use specific commands | `Router(config-if)# `<br> `Router(config-subif)# ` | Use **exit** command to return to global configuration<br>Use **end** command to return to privileged EXEC mode | Root user who makes specific system changes
