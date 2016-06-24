@@ -60,7 +60,7 @@ Requirements:
 ######2. Open a Linux terminal window on the computer.
 
 ######3. To connect through console line to the Cisco Router we use the command
-```bash
+```sh
 sudo screen /dev/ttyUSB1 9600
 ```
 (The router boots slowly, so it will take a while from plugging it in to actually giving it commands.)
@@ -101,4 +101,20 @@ Command | Purpose
 `IR800(config-line)# ` **transport input telnet** | Put Telnet as the protocol for connecting to these lines
 `IR800(config-line)# ` **password _wyliodrin_** | Telnet password
 `IR800(config-line)# ` **exit** | Exit to global configuration mode
-`IR800(config)# ` **enable secret _wyliodrinPriv_** | Password for privileged EXEC mode
+`IR800(config)# ` **enable secret _wyliodrinPriv_** | Password to access privileged EXEC mode
+`IR800(config)# ` **end** | Return to privileged EXEC mode
+`IR800# ` **show ip interface brief vlan100** | Get the address assigned by DHCP
+
+Note: The address may not be immediately assigned, it usually takes around 30 seconds to one minute for the whole process to stabilize. 
+
+######2. On the computer enter in a terminal and write
+```sh
+**telnet x.x.x.x**              #where x.x.x.x is the IP on seen on the output of the last command
+Password: **wyliodrin**         #telnet password, will not be visible when written
+
+IR800> **enable**
+Password: **wyliodrinPriv**     #privileged EXEC password
+IR800#
+```
+
+######3. We now successfully connected through Telnet to our router.
