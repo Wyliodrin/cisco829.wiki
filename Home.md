@@ -152,7 +152,7 @@ Note: It may take a while for Linux to initialize, so if the last command does n
 
 ######2. We will connect to the Linux using a feature of the Cisco Router: Telneting to the interface GigabitEthernet 5 address on the port **2070** will open a terminal on Yocto Linux.
 ```
-IR800(config)# telnet 10.0.0.1 2070
+IR800# telnet 10.0.0.1 2070
 ```
 
 ######3. Input `root` as the username (there is no password set up).
