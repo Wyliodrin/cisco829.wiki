@@ -146,9 +146,7 @@ Command | Purpose
 `IR800(dhcp-config)# ` **default-router 10.0.0.1** | Address of the interface that routes the trafic
 `IR800(dhcp-config)# ` **dns 8.8.8.8** | Take the Google's DNS address
 `IR800(dhcp-config)# ` **exit** | Exit to global configuration mode
-`IR800(config)# ` **ip nat inside source static** | Enter configuration mode for Linux's line
-`IR800(config)# ` **access-list 10 permit 10.0.0.0 0.0.0.255** | NAT access-list
-`IR800(config)# ` **ip nat inside source list 10 pool LINUXPOOL overload** | NAT command
+`IR800(config)# ` **ip nat inside source static 10.0.0.2 192.168.3.131** | Enter configuration mode for Linux's line
 `IR800(config)# ` **line 1/4** | Enter configuration mode for Linux's line
 `IR800(config-line)# ` **transport input all** | Permit connection through any method possible
 `IR800(config-line)# ` **end** | Return to privileged EXEC mode
