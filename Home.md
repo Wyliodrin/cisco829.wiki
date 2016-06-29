@@ -85,6 +85,7 @@ Command | Purpose
 `IR800# ` **configure terminal** | Get to global configuration mode
 `IR800(config)# ` **interface vlan 100** | Enter configuration mode for VLAN 100
 `IR800(config-if)# ` **ip address dhcp** | Force the VLAN to take IP addresses from the DHCP capable device
+`IR800(config-if)# ` **ip nat outside** | Mark the interface as outgoing for our Linux
 `IR800(config-if)# ` **no shutdown** | Make sure the VLAN interface is up
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config)# ` **vlan 100** | Make sure the VLAN is created
@@ -138,11 +139,16 @@ Command | Purpose
 `IR800(config-if)# ` **ipv6 enable** | Open IPv6 communication on this interface
 `IR800(config-if)# ` **ipv6 address auto** | Autoconfiguration of IPv6 address
 `IR800(config-if)# ` **no shutdown** | Make sure the interface is up
+`IR800(config-if)# ` **ip nat inside** | Mark the interface as incoming for our Linux
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config)# ` **ip dhcp pool LINUXPOOL** | Enter configuration mode for DHCP pool with name LINUXPOOL
 `IR800(dhcp-config)# ` **network 10.0.0.0 255.255.255.0** | Network range for DHCP
 `IR800(dhcp-config)# ` **default-router 10.0.0.1** | Address of the interface that routes the trafic
+`IR800(dhcp-config)# ` **dns 8.8.8.8** | Take the Google's DNS address
 `IR800(dhcp-config)# ` **exit** | Exit to global configuration mode
+`IR800(config)# ` **ip nat inside source static** | Enter configuration mode for Linux's line
+`IR800(config)# ` **access-list 10 permit 10.0.0.0 0.0.0.255** | NAT access-list
+`IR800(config)# ` **ip nat inside source list 10 pool LINUXPOOL overload** | NAT command
 `IR800(config)# ` **line 1/4** | Enter configuration mode for Linux's line
 `IR800(config-line)# ` **transport input all** | Permit connection through any method possible
 `IR800(config-line)# ` **end** | Return to privileged EXEC mode
