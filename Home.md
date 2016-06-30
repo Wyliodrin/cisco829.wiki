@@ -169,8 +169,7 @@ root@IR800-GOS-1:~#
 ```sh
 root@IR800-GOS-1:~# **paswd**
 Changing password for root.
-(current) UNIX password:   #here type wyliodrin (it will be invisibile as you type)
-Enter new UNIX password:   #wyliodrin again here
-Retype new UNIX password: 
+Enter new UNIX password:    #here type wyliodrin (it will be invisibile as you type)
+Retype new UNIX password:   #wyliodrin again here 
 
 ```
