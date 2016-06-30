@@ -165,9 +165,9 @@ IR800# telnet 10.0.0.1 2070
 ```sh
 root@IR800-GOS-1:~# 
 ```
-######5. Add a password to be able to connect through SSH from another device
+######5. Add a password to be able to connect through SSH from another device using  `passwd` command:
 ```sh
-root@IR800-GOS-1:~# **paswd**
+root@IR800-GOS-1:~# paswd
 Changing password for root.
 Enter new UNIX password:    #here type wyliodrin (it will be invisibile as you type)
 Retype new UNIX password:   #wyliodrin again here 
