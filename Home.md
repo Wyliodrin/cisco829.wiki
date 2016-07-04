@@ -154,6 +154,11 @@ Command | Purpose
 
 Note: It may take a while for Linux to initialize, so if the last command does not give the expected output, repeat it several times.
 
+When the command prints out `OS: RUNNING` then (ONLY THEN) activate SSH by using the following command:
+Command | Purpose
+:---:|:---:
+`IR800# ` **iox host exec enablessh IR800** | Activate SSH in Guest
+
 ######2. We will connect to the Linux using a feature of the Cisco Router: Telneting to the interface GigabitEthernet 5 address on the port **2070** will open a terminal on Yocto Linux.
 ```
 IR800# telnet 10.0.0.1 2070
