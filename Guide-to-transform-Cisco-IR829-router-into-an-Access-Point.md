@@ -87,14 +87,17 @@ Command | Purpose
 
 #EXTRA
 
-If you want to tweak with your wireless other advanced settings, you can use the following commands (use **?** and **TAB** for auto-completion):
+If you want to tweak with your wireless other advanced settings, you can use the following **OPTIONAL** commands (use **?** and **TAB** for auto-completion):
 
 Command | Purpose
 :---:|:---:
 `ap(config)# ` **int dot11radio 0** | Configuration mode for physical wireless equipment
  | 
+`ap(config-if)# ` **station-role** | Sets the wireless device's role
+`ap(config-if)# ` **speed** | Sets the wireless device's speed 
+`ap(config-if)# ` **power local** | Set the transmit power of the wireless device
+`ap(config-if)# ` **power client** |  Sets the maximum power level allowed on client devices that associate to the wireless device.
+`ap(config-if)# ` **antenna receive** | Sets the antenna(s) which can receive
+`ap(config-if)# ` **antenna transmit** | Sets the antenna(s) which can transmit
+ | 
 `ap(config-if)# ` **exit** | Exit to global configuration mode
-`ap(config-if)# ` **dot11 ssid WYLIODRIN** | Configuration mode for the SSID WYLIODRIN
-`ap(config-ssid)# ` **authentication key-management wpa version 2** | Make it use WPA2 connection protocol
-`ap(config-ssid)# ` **wpa-psk ascii 0 password123** | Put the WPA2 password in clear text
-`ap(config-ssid)# ` **exit** | Exit to global configuration mode
