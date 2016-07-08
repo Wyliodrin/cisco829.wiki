@@ -25,4 +25,17 @@ Command | Purpose
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **exit** | Exit to global configuration mode
 
