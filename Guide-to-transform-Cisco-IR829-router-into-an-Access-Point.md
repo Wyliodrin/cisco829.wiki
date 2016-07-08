@@ -70,7 +70,7 @@ Command | Purpose
 Now the Router will have wireless enabled and open for anyone to connect.
 
 We can put a password on it (WPA2-PSK - the most secure protocol to date for wireless).
-Execute the following oh the AP:
+Execute the following on the AP:
 
 Command | Purpose
 :---:|:---:
