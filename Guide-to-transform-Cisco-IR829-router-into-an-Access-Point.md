@@ -22,20 +22,24 @@ Command | Purpose
 `IR800(config-if)# ` **ip add 10.21.0.20 255.255.255.0** | Force the VLAN to take IP addresses from the DHCP capable device
 `IR800(config-if)# ` **no shutdown** | Make sure the VLAN interface is up
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **interface vlan1** | Exit to global configuration mode
+`IR800(config-if)# ` **ip address 10.10.0.30 255.255.255.0** | Exit to global configuration mode
+`IR800(config-if)# ` **no shutdown** | Exit to global configuration mode
 `IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
-`IR800(config-if)# ` **exit** | Exit to global configuration mode
+`IR800(config-if)# ` **interface range gigabit1-4** | Exit to global configuration mode
+`IR800(config-if)# ` **switchport mode access** | Exit to global configuration mode
+`IR800(config-if)# ` **switchport access vlan 1** | Exit to global configuration mode
+`IR800(config-if)# ` **end** | Exit to global configuration mode
+`IR800(config-if)# ` **service-module wlan-ap0 session** | Exit to global configuration mode
+
+Now we are connected through telnet to the AP's console, a whole new environment with the same IOS commands.
+
+After we press **Enter** once, we will be presented with a login to AP console prompt.
+The default username is **cisco** and the default password is **cisco**.
+
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
 
