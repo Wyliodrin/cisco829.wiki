@@ -42,4 +42,10 @@ The default username is **cisco** and the default password is **cisco**.
 `ap(config-if)# ` **exit** | Exit to global configuration mode
 `ap(config-if)# ` **exit** | Exit to global configuration mode
 `ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
+`ap(config-if)# ` **exit** | Exit to global configuration mode
 
